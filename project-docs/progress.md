@@ -10,12 +10,18 @@
     - Styling: NativeWind / Vanilla CSS (To be finalized)
     - State Management: Redux Toolkit (Recommended)
 
-## Project Status: Step 7 Completed
+## Project Status: Step 8 Completed
 Setup summary:
 - Initialized Expo project and folder structure.
 - Established global theme and navigation systems.
 - Built Home, Doctor, and Booking screens.
-- Implemented "Ask Asian AI" Chat feature.
+- Implemented AI Chat and Health Library features.
+
+## Health Library Features
+- **Categorical Browsing:** Filter information by Diseases, Symptoms, Treatments, and Medicines.
+- **Accordion UI:** Interactive expandable sections for deep-diving into specific medical topics.
+- **Card-Based Interface:** Clean, modern layout for easy information scanning.
+- **Kidney Health Focus:** Content tailored to Asian Kidney Hospital's primary focus areas.
 
 ## AI Chat Features
 - **Conversational UI:** Real-time messaging interface with distinct user/AI bubbles.
@@ -80,8 +86,8 @@ Setup summary:
 5. [x] Doctor Search & Listing (Step 5)
 6. [x] Appointment Booking System (Step 6)
 7. [x] AI Chat Feature (Step 7)
-8. [ ] Auth Module Implementation (Step 8)
-9. [ ] Patient Profile & Medical Records (Step 9)
+8. [x] Health Library Implementation (Step 8)
+9. [ ] Auth Module Implementation (Step 9)
 10. [ ] Notifications & Push Notifications (Step 10)
 11. [ ] Payment Integration (Step 11)
 12. [ ] Feedback & Support (Step 12)
