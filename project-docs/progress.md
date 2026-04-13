@@ -10,16 +10,17 @@
     - Styling: NativeWind / Vanilla CSS (To be finalized)
     - State Management: Redux Toolkit (Recommended)
 
-## Project Status: Step 2 Completed
+## Project Status: Step 3 Completed
 Setup summary:
 - Initialized Expo project and folder structure.
 - Installed core dependencies (Navigation, Redux, etc.).
-- Established global theme system with centralized colors and typography.
+- Established global theme system.
+- Implemented core navigation (Bottom Tabs & Root Stack).
 
-## Theme Structure
-- `/src/theme/colors.js`: Medical-grade color palette.
-- `/src/theme/typography.js`: Standardized font styles for headings and body.
-- `/src/theme/index.js`: Main theme object with spacing and radius constants.
+## Navigation Structure
+- `src/navigation/AppNavigator.js`: Root Stack Navigator.
+- `src/navigation/TabNavigator.js`: Bottom Tab Navigator with 5 main tabs.
+- `src/screens/`: Placeholder screens for Home, Appointments, Doctors, Health Library, and Profile.
 
 ## Installed Dependencies
 ### Core
@@ -30,6 +31,7 @@ Setup summary:
 ### Navigation
 - `@react-navigation/native`: ^7.2.2
 - `@react-navigation/native-stack`: ^7.14.10
+- `@react-navigation/bottom-tabs`: ^7.15.9
 - `react-native-screens`: ~4.16.0
 - `react-native-safe-area-context`: ~5.6.0
 
@@ -48,10 +50,10 @@ Setup summary:
 
 ## Task List (Step 1–16)
 1. [x] Dependency Installation (Step 1)
-2. [ ] Setup Theme and Global Styles (Step 2)
-3. [ ] Main Navigation Navigation (Step 3)
-4. [ ] Home Screen Design (Step 4)
-5. [ ] Doctor Search & Listing (Step 5)
+2. [x] Setup Theme and Global Styles (Step 2)
+3. [x] Setup Navigation System (Step 3)
+4. [ ] Auth Module Implementation (Step 4)
+5. [ ] Home Screen Design (Step 5)
 6. [ ] Doctor Details & Booking Flow (Step 6)
 7. [ ] Appointment Management (Step 7)
 8. [ ] Patient Profile & Medical Records (Step 8)

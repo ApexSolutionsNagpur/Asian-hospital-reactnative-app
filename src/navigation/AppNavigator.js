@@ -1,0 +1,16 @@
+import React from 'react';
+import { createNativeStackNavigator } from '@react-navigation/native-stack';
+import TabNavigator from './TabNavigator';
+
+const Stack = createNativeStackNavigator();
+
+const AppNavigator = () => {
+    return (
+        <Stack.Navigator screenOptions={{ headerShown: false }}>
+            <Stack.Screen name="MainTabs" component={TabNavigator} />
+            {/* Detail screens will be added here later */}
+        </Stack.Navigator>
+    );
+};
+
+export default AppNavigator;
