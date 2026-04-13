@@ -10,23 +10,40 @@
     - Styling: NativeWind / Vanilla CSS (To be finalized)
     - State Management: Redux Toolkit (Recommended)
 
-## Project Status: Step 0 Completed
+## Project Status: Step 1 Completed
 Setup summary:
-- Initialized Expo project using blank template.
-- Established folder structure (`/src`, `/assets`, etc.).
-- Initialized Git repository.
-- Created documentation system.
+- Initialized Expo project and folder structure.
+- Installed core dependencies: Navigation, Redux, Axios, React Hook Form, AsyncStorage, Notifications, and Lottie.
 
 ## Installed Dependencies
+### Core
 - `expo`: ~54.0.33
-- `expo-status-bar`: ~3.0.9
 - `react`: 19.1.0
 - `react-native`: 0.81.5
 
+### Navigation
+- `@react-navigation/native`: ^7.2.2
+- `@react-navigation/native-stack`: ^7.14.10
+- `react-native-screens`: ~4.16.0
+- `react-native-safe-area-context`: ~5.6.0
+
+### State Management & Networking
+- `@reduxjs/toolkit`: ^2.11.2
+- `react-redux`: ^9.2.0
+- `axios`: ^1.15.0
+
+### Forms & Storage
+- `react-hook-form`: ^7.72.1
+- `@react-native-async-storage/async-storage`: 2.2.0
+
+### Animations & Notifications
+- `expo-notifications`: ~0.32.16
+- `lottie-react-native`: ~7.3.1
+
 ## Task List (Step 1–16)
-1. [ ] Setup Theme and Global Styles (Step 1)
-2. [ ] Main Navigation Navigation (Step 2)
-3. [ ] Auth Module Implementation (Step 3)
+1. [x] Dependency Installation (Step 1)
+2. [ ] Setup Theme and Global Styles (Step 2)
+3. [ ] Main Navigation Navigation (Step 3)
 4. [ ] Home Screen Design (Step 4)
 5. [ ] Doctor Search & Listing (Step 5)
 6. [ ] Doctor Details & Booking Flow (Step 6)
