@@ -10,10 +10,16 @@
     - Styling: NativeWind / Vanilla CSS (To be finalized)
     - State Management: Redux Toolkit (Recommended)
 
-## Project Status: Step 1 Completed
+## Project Status: Step 2 Completed
 Setup summary:
 - Initialized Expo project and folder structure.
-- Installed core dependencies: Navigation, Redux, Axios, React Hook Form, AsyncStorage, Notifications, and Lottie.
+- Installed core dependencies (Navigation, Redux, etc.).
+- Established global theme system with centralized colors and typography.
+
+## Theme Structure
+- `/src/theme/colors.js`: Medical-grade color palette.
+- `/src/theme/typography.js`: Standardized font styles for headings and body.
+- `/src/theme/index.js`: Main theme object with spacing and radius constants.
 
 ## Installed Dependencies
 ### Core
