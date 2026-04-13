@@ -10,12 +10,18 @@
     - Styling: NativeWind / Vanilla CSS (To be finalized)
     - State Management: Redux Toolkit (Recommended)
 
-## Project Status: Step 9 Completed
+## Project Status: Step 10 Completed
 Setup summary:
 - Initialized Expo project and folder structure.
 - Established global theme and navigation systems.
-- Built Home, Doctor, Booking, and Library screens.
-- Implemented AI Chat and Medical Records features.
+- Built Home, Doctor, Booking, Library, and Medical Records screens.
+- Implemented Profile and Family Management dashboard.
+
+## Profile & Family Features
+- **User Profile:** Summary of personal info with edit capabilities.
+- **Family Management:** Horizontal list to manage sub-profiles for family members.
+- **Saved Doctors:** Quick access to bookmarked specialist profiles.
+- **App Settings:** Modular settings layout for notifications, privacy, and support.
 
 ## Medical Records Features
 - **Medical Timeline:** Visual history of lab tests, prescriptions, and imaging reports.
@@ -94,9 +100,9 @@ Setup summary:
 7. [x] AI Chat Feature (Step 7)
 8. [x] Health Library Implementation (Step 8)
 9. [x] Reports & Medical Records (Step 9)
-10. [ ] Auth Module Implementation (Step 10)
-11. [ ] Payment Integration (Step 11)
-12. [ ] Feedback & Support (Step 12)
+10. [x] Profile & Family Management (Step 10)
+11. [ ] Auth Module Implementation (Step 11)
+12. [ ] Notifications & Push Notifications (Step 12)
 13. [ ] Admin/Doctor Dashboard (Step 13)
 14. [ ] Performance Optimization (Step 14)
 15. [ ] Testing & Bug Fixing (Step 15)
