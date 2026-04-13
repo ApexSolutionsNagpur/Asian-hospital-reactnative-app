@@ -39,6 +39,7 @@ const HomeScreen = ({ navigation }) => {
             style={styles.actionItem}
             onPress={() => {
                 if (item.title === 'Ask Asian AI') navigation.navigate('Chat');
+                if (item.title === 'Medical Records') navigation.navigate('Reports');
             }}
         >
             <View style={[styles.iconContainer, { backgroundColor: item.color }]}>
