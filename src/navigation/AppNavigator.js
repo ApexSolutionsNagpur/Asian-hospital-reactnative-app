@@ -4,6 +4,7 @@ import TabNavigator from './TabNavigator';
 import DoctorDetailScreen from '../screens/DoctorDetailScreen';
 import BookingScreen from '../screens/BookingScreen';
 import BookingConfirmScreen from '../screens/BookingConfirmScreen';
+import ChatScreen from '../screens/ChatScreen';
 
 const Stack = createNativeStackNavigator();
 
@@ -25,6 +26,11 @@ const AppNavigator = () => {
                 name="BookingConfirm"
                 component={BookingConfirmScreen}
                 options={{ headerShown: true, title: 'Confirmation' }}
+            />
+            <Stack.Screen
+                name="Chat"
+                component={ChatScreen}
+                options={{ headerShown: true, title: 'Ask Asian AI' }}
             />
         </Stack.Navigator>
     );

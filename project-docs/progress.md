@@ -10,12 +10,18 @@
     - Styling: NativeWind / Vanilla CSS (To be finalized)
     - State Management: Redux Toolkit (Recommended)
 
-## Project Status: Step 6 Completed
+## Project Status: Step 7 Completed
 Setup summary:
 - Initialized Expo project and folder structure.
 - Established global theme and navigation systems.
-- Built Home and Doctor screens.
-- Implemented multi-step Appointment Booking system.
+- Built Home, Doctor, and Booking screens.
+- Implemented "Ask Asian AI" Chat feature.
+
+## AI Chat Features
+- **Conversational UI:** Real-time messaging interface with distinct user/AI bubbles.
+- **Smart Suggestions:** Dynamic chips for quick queries (e.g., "Find a Nephrologist").
+- **Medical Disclaimer:** Integrated warning regarding the informational nature of AI responses.
+- **Doctor Recommendations:** Context-aware doctor profiles suggested within the chat flow.
 
 ## Booking System Features
 - **Slot Selection:** Interactive calendar (7 days) and time slot grid (Morning/Evening).
@@ -73,9 +79,9 @@ Setup summary:
 4. [x] Home Screen Design (Step 4)
 5. [x] Doctor Search & Listing (Step 5)
 6. [x] Appointment Booking System (Step 6)
-7. [ ] Auth Module Implementation (Step 7)
-8. [ ] Patient Profile & Medical Records (Step 8)
-9. [ ] Hospital Services & Departments (Step 9)
+7. [x] AI Chat Feature (Step 7)
+8. [ ] Auth Module Implementation (Step 8)
+9. [ ] Patient Profile & Medical Records (Step 9)
 10. [ ] Notifications & Push Notifications (Step 10)
 11. [ ] Payment Integration (Step 11)
 12. [ ] Feedback & Support (Step 12)

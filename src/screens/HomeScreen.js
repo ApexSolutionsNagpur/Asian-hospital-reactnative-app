@@ -35,7 +35,12 @@ const DOCTORS = [
 
 const HomeScreen = ({ navigation }) => {
     const renderQuickAction = ({ item }) => (
-        <TouchableOpacity style={styles.actionItem}>
+        <TouchableOpacity
+            style={styles.actionItem}
+            onPress={() => {
+                if (item.title === 'Ask Asian AI') navigation.navigate('Chat');
+            }}
+        >
             <View style={[styles.iconContainer, { backgroundColor: item.color }]}>
                 <Ionicons name={item.icon} size={24} color={theme.colors.primary} />
             </View>
