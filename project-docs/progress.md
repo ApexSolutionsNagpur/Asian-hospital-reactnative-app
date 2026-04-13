@@ -10,11 +10,18 @@
     - Styling: NativeWind / Vanilla CSS (To be finalized)
     - State Management: Redux Toolkit (Recommended)
 
-## Project Status: Step 4 Completed
+## Project Status: Step 5 Completed
 Setup summary:
 - Initialized Expo project and folder structure.
 - Established global theme and navigation systems.
-- Built the main Home Screen dashboard.
+- Built Home Screen dashboard.
+- Implemented Doctor Listing and Detail screens with filtering.
+
+## Doctor Screen Features
+- **Doctor List:** Searchable list of specialists with experience and rating.
+- **Filter Bottom Sheet:** Interactive UI for filtering by speciality and other criteria.
+- **Doctor Details:** Comprehensive profile view with stats and "About" section.
+- **Booking Flow:** Integrated book button for scheduling appointments.
 
 ## Home Screen Components
 - **Search Bar:** Functional UI for searching doctors and services.
@@ -58,8 +65,8 @@ Setup summary:
 2. [x] Setup Theme and Global Styles (Step 2)
 3. [x] Setup Navigation System (Step 3)
 4. [x] Home Screen Design (Step 4)
-5. [ ] Auth Module Implementation (Step 5)
-6. [ ] Doctor Search & Listing (Step 6)
+5. [x] Doctor Search & Listing (Step 5)
+6. [ ] Auth Module Implementation (Step 6)
 7. [ ] Appointment Management (Step 7)
 8. [ ] Patient Profile & Medical Records (Step 8)
 9. [ ] Hospital Services & Departments (Step 9)

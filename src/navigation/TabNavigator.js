@@ -6,7 +6,7 @@ import { theme } from '../theme';
 // Screens
 import HomeScreen from '../screens/HomeScreen';
 import AppointmentsScreen from '../screens/AppointmentsScreen';
-import DoctorsScreen from '../screens/DoctorsScreen';
+import DoctorListScreen from '../screens/DoctorListScreen';
 import LibraryScreen from '../screens/LibraryScreen';
 import ProfileScreen from '../screens/ProfileScreen';
 
@@ -50,7 +50,7 @@ const TabNavigator = () => {
         >
             <Tab.Screen name="Home" component={HomeScreen} />
             <Tab.Screen name="Appointments" component={AppointmentsScreen} />
-            <Tab.Screen name="Doctors" component={DoctorsScreen} />
+            <Tab.Screen name="Doctors" component={DoctorListScreen} />
             <Tab.Screen name="Library" component={LibraryScreen} />
             <Tab.Screen name="Profile" component={ProfileScreen} />
         </Tab.Navigator>

@@ -28,12 +28,12 @@ const QUICK_ACTIONS = [
 ];
 
 const DOCTORS = [
-    { id: '1', name: 'Dr. Sarah Johnson', speciality: 'Cardiologist', rating: '4.8', image: 'https://i.pravatar.cc/150?u=1' },
-    { id: '2', name: 'Dr. Michael Chen', speciality: 'Neurologist', rating: '4.9', image: 'https://i.pravatar.cc/150?u=2' },
-    { id: '3', name: 'Dr. Emma Wilson', speciality: 'Pediatrician', rating: '4.7', image: 'https://i.pravatar.cc/150?u=3' },
+    { id: '1', name: 'Dr. Sarah Johnson', speciality: 'Cardiologist', rating: '4.8', experience: '12 years', image: 'https://i.pravatar.cc/150?u=1' },
+    { id: '2', name: 'Dr. Michael Chen', speciality: 'Neurologist', rating: '4.9', experience: '15 years', image: 'https://i.pravatar.cc/150?u=2' },
+    { id: '3', name: 'Dr. Emma Wilson', speciality: 'Pediatrician', rating: '4.7', experience: '10 years', image: 'https://i.pravatar.cc/150?u=3' },
 ];
 
-const HomeScreen = () => {
+const HomeScreen = ({ navigation }) => {
     const renderQuickAction = ({ item }) => (
         <TouchableOpacity style={styles.actionItem}>
             <View style={[styles.iconContainer, { backgroundColor: item.color }]}>
@@ -44,7 +44,10 @@ const HomeScreen = () => {
     );
 
     const renderDoctor = ({ item }) => (
-        <TouchableOpacity style={styles.doctorCard}>
+        <TouchableOpacity
+            style={styles.doctorCard}
+            onPress={() => navigation.navigate('DoctorDetail', { doctor: item })}
+        >
             <Image source={{ uri: item.image }} style={styles.doctorImage} />
             <View style={styles.doctorInfo}>
                 <Text style={theme.typography.heading.h4}>{item.name}</Text>
