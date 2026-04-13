@@ -10,12 +10,17 @@
     - Styling: NativeWind / Vanilla CSS (To be finalized)
     - State Management: Redux Toolkit (Recommended)
 
-## Project Status: Step 3 Completed
+## Project Status: Step 4 Completed
 Setup summary:
 - Initialized Expo project and folder structure.
-- Installed core dependencies (Navigation, Redux, etc.).
-- Established global theme system.
-- Implemented core navigation (Bottom Tabs & Root Stack).
+- Established global theme and navigation systems.
+- Built the main Home Screen dashboard.
+
+## Home Screen Components
+- **Search Bar:** Functional UI for searching doctors and services.
+- **Quick Actions Grid:** 3x3 grid for primary app functions (Booking, Emergency, etc.).
+- **Upcoming Appointment Card:** Prominent status card for the next scheduled visit.
+- **Featured Doctors:** Horizontal scrolling list of specialist profile cards.
 
 ## Navigation Structure
 - `src/navigation/AppNavigator.js`: Root Stack Navigator.
@@ -52,9 +57,9 @@ Setup summary:
 1. [x] Dependency Installation (Step 1)
 2. [x] Setup Theme and Global Styles (Step 2)
 3. [x] Setup Navigation System (Step 3)
-4. [ ] Auth Module Implementation (Step 4)
-5. [ ] Home Screen Design (Step 5)
-6. [ ] Doctor Details & Booking Flow (Step 6)
+4. [x] Home Screen Design (Step 4)
+5. [ ] Auth Module Implementation (Step 5)
+6. [ ] Doctor Search & Listing (Step 6)
 7. [ ] Appointment Management (Step 7)
 8. [ ] Patient Profile & Medical Records (Step 8)
 9. [ ] Hospital Services & Departments (Step 9)
