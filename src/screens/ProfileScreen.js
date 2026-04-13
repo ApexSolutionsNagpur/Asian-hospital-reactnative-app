@@ -10,6 +10,7 @@ import {
 } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 import { theme } from '../theme';
+import { authService } from '../services/authService';
 
 const FAMILY_MEMBERS = [
     { id: '1', name: 'Wife', relation: 'Spouse', image: 'https://i.pravatar.cc/100?u=wife' },
@@ -22,9 +23,14 @@ const SAVED_DOCTORS = [
     { id: '2', name: 'Dr. Michael Chen', speciality: 'Neurology', image: 'https://i.pravatar.cc/100?u=2' },
 ];
 
-const ProfileScreen = () => {
-    const renderSettingItem = (icon, title, color = theme.colors.text.primary) => (
-        <TouchableOpacity style={styles.settingItem}>
+const ProfileScreen = ({ navigation }) => {
+    const handleLogout = async () => {
+        await authService.logout();
+        navigation.replace('Login');
+    };
+
+    const renderSettingItem = (icon, title, color = theme.colors.text.primary, onPress) => (
+        <TouchableOpacity style={styles.settingItem} onPress={onPress}>
             <View style={styles.settingLeft}>
                 <View style={styles.iconBox}>
                     <Ionicons name={icon} size={22} color={theme.colors.primary} />
@@ -91,7 +97,7 @@ const ProfileScreen = () => {
                 {renderSettingItem('notifications-outline', 'Notifications')}
                 {renderSettingItem('shield-checkmark-outline', 'Privacy & Security')}
                 {renderSettingItem('help-circle-outline', 'Help & Support')}
-                {renderSettingItem('log-out-outline', 'Logout', '#FF5252')}
+                {renderSettingItem('log-out-outline', 'Logout', '#FF5252', handleLogout)}
             </View>
 
             <View style={{ height: 40 }} />

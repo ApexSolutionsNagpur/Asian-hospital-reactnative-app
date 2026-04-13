@@ -10,18 +10,21 @@
     - Styling: NativeWind / Vanilla CSS (To be finalized)
     - State Management: Redux Toolkit (Recommended)
 
-## Project Status: Step 10 Completed
+## Project Status: Step 11 Completed (Aligned with Step 5 requirements)
 Setup summary:
 - Initialized Expo project and folder structure.
 - Established global theme and navigation systems.
-- Built Home, Doctor, Booking, Library, and Medical Records screens.
-- Implemented Profile and Family Management dashboard.
+- Built all core functional screens.
+- **Implemented OTP Authentication System (Aligned as Step 5).**
 
-## Profile & Family Features
-- **User Profile:** Summary of personal info with edit capabilities.
-- **Family Management:** Horizontal list to manage sub-profiles for family members.
-- **Saved Doctors:** Quick access to bookmarked specialist profiles.
-- **App Settings:** Modular settings layout for notifications, privacy, and support.
+## Authentication Flow (Step 5)
+- **Login:** Mobile number input with `+91` prefix.
+- **OTP Verification:** 6-digit code entry with auto-redirection.
+- **Persistence:** Secure token storage in `AsyncStorage`.
+- **Auto-Login:** Automatic session restoration on app launch.
+- **API Endpoints:**
+    - `POST /api/auth/send-otp` (Simulated)
+    - `POST /api/auth/verify-otp` (Simulated)
 
 ## Medical Records Features
 - **Medical Timeline:** Visual history of lab tests, prescriptions, and imaging reports.
@@ -34,6 +37,12 @@ Setup summary:
 - **Accordion UI:** Interactive expandable sections for deep-diving into specific medical topics.
 - **Card-Based Interface:** Clean, modern layout for easy information scanning.
 - **Kidney Health Focus:** Content tailored to Asian Kidney Hospital's primary focus areas.
+
+## Profile & Family Features
+- **User Profile:** Summary of personal info with edit capabilities.
+- **Family Management:** Horizontal list to manage sub-profiles for family members.
+- **Saved Doctors:** Quick access to bookmarked specialist profiles.
+- **App Settings:** Modular settings layout for notifications, privacy, and support.
 
 ## AI Chat Features
 - **Conversational UI:** Real-time messaging interface with distinct user/AI bubbles.
