@@ -60,7 +60,10 @@ const DoctorDetailScreen = ({ route, navigation }) => {
             </ScrollView>
 
             <View style={styles.footer}>
-                <TouchableOpacity style={styles.bookBtn}>
+                <TouchableOpacity
+                    style={styles.bookBtn}
+                    onPress={() => navigation.navigate('Booking', { doctor })}
+                >
                     <Text style={styles.bookBtnText}>Book Appointment</Text>
                 </TouchableOpacity>
             </View>

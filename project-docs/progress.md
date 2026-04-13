@@ -10,12 +10,18 @@
     - Styling: NativeWind / Vanilla CSS (To be finalized)
     - State Management: Redux Toolkit (Recommended)
 
-## Project Status: Step 5 Completed
+## Project Status: Step 6 Completed
 Setup summary:
 - Initialized Expo project and folder structure.
 - Established global theme and navigation systems.
-- Built Home Screen dashboard.
-- Implemented Doctor Listing and Detail screens with filtering.
+- Built Home and Doctor screens.
+- Implemented multi-step Appointment Booking system.
+
+## Booking System Features
+- **Slot Selection:** Interactive calendar (7 days) and time slot grid (Morning/Evening).
+- **Booking Summary:** Clear overview of doctor, time, and consultation fees before payment.
+- **Payment Placeholder:** Simulated payment gateway for final confirmation.
+- **Success State:** Instant visual confirmation with checkmark and booking details.
 
 ## Doctor Screen Features
 - **Doctor List:** Searchable list of specialists with experience and rating.
@@ -66,8 +72,8 @@ Setup summary:
 3. [x] Setup Navigation System (Step 3)
 4. [x] Home Screen Design (Step 4)
 5. [x] Doctor Search & Listing (Step 5)
-6. [ ] Auth Module Implementation (Step 6)
-7. [ ] Appointment Management (Step 7)
+6. [x] Appointment Booking System (Step 6)
+7. [ ] Auth Module Implementation (Step 7)
 8. [ ] Patient Profile & Medical Records (Step 8)
 9. [ ] Hospital Services & Departments (Step 9)
 10. [ ] Notifications & Push Notifications (Step 10)
