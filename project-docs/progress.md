@@ -10,12 +10,18 @@
     - Styling: NativeWind / Vanilla CSS (To be finalized)
     - State Management: Redux Toolkit (Recommended)
 
-## Project Status: Step 11 Completed (Aligned with Step 5 requirements)
+## Project Status: Step 12 Completed
 Setup summary:
 - Initialized Expo project and folder structure.
 - Established global theme and navigation systems.
-- Built all core functional screens.
-- **Implemented OTP Authentication System (Aligned as Step 5).**
+- Built all core functional screens and Authentication.
+- **Implemented Notifications System (Step 12).**
+
+## Notification Features
+- **Expo Push Integration:** Wired up permissions and token registration for push alerts.
+- **In-App Timeline:** Chronological view of all notifications (Reminders, Reports, Offers).
+- **Deep Linking:** Tap-to-navigate logic connecting alerts to relevant app screens.
+- **Status Indicators:** Color-coded icons for easy recognition of alert types.
 
 ## Authentication Flow (Step 5)
 - **Login:** Mobile number input with `+91` prefix.
@@ -104,15 +110,15 @@ Setup summary:
 2. [x] Setup Theme and Global Styles (Step 2)
 3. [x] Setup Navigation System (Step 3)
 4. [x] Home Screen Design (Step 4)
-5. [x] Doctor Search & Listing (Step 5)
-6. [x] Appointment Booking System (Step 6)
-7. [x] AI Chat Feature (Step 7)
-8. [x] Health Library Implementation (Step 8)
-9. [x] Reports & Medical Records (Step 9)
-10. [x] Profile & Family Management (Step 10)
-11. [ ] Auth Module Implementation (Step 11)
-12. [ ] Notifications & Push Notifications (Step 12)
-13. [ ] Admin/Doctor Dashboard (Step 13)
+5. [x] OTP Authentication System (Step 5)
+6. [x] Doctor Search & Listing (Step 6)
+7. [x] Appointment Booking System (Step 7)
+8. [x] AI Chat Feature (Step 8)
+9. [x] Health Library Implementation (Step 9)
+10. [x] Reports & Medical Records (Step 10)
+11. [x] Profile & Family Management (Step 11)
+12. [x] Notifications & Push Notifications (Step 12)
+13. [ ] Cashfree Integration (Step 13)
 14. [ ] Performance Optimization (Step 14)
 15. [ ] Testing & Bug Fixing (Step 15)
 16. [ ] Deployment & Store Submission (Step 16)

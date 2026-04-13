@@ -8,6 +8,7 @@ import ChatScreen from '../screens/ChatScreen';
 import ReportsScreen from '../screens/ReportsScreen';
 import LoginScreen from '../screens/LoginScreen';
 import OTPScreen from '../screens/OTPScreen';
+import NotificationsScreen from '../screens/NotificationsScreen';
 import { authService } from '../services/authService';
 
 const Stack = createNativeStackNavigator();
@@ -42,7 +43,16 @@ const AppNavigator = () => {
                     <Stack.Screen name="Booking" component={BookingScreen} options={{ headerShown: true, title: 'Select Slot' }} />
                     <Stack.Screen name="BookingConfirm" component={BookingConfirmScreen} options={{ headerShown: true, title: 'Confirmation' }} />
                     <Stack.Screen name="Chat" component={ChatScreen} options={{ headerShown: true, title: 'Ask Asian AI' }} />
-                    <Stack.Screen name="Reports" component={ReportsScreen} options={{ headerShown: true, title: 'Medical Records' }} />
+                    <Stack.Screen
+                        name="Reports"
+                        component={ReportsScreen}
+                        options={{ headerShown: true, title: 'Medical Records' }}
+                    />
+                    <Stack.Screen
+                        name="Notifications"
+                        component={NotificationsScreen}
+                        options={{ headerShown: true, title: 'Notifications' }}
+                    />
                 </>
             ) : (
                 <>
