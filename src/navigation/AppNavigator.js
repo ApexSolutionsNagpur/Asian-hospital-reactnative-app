@@ -15,16 +15,17 @@ import { authService } from '../services/authService';
 const Stack = createNativeStackNavigator();
 
 const AppNavigator = () => {
-    const [isLoading, setIsLoading] = useState(true);
-    const [userToken, setUserToken] = useState(null);
+    const [isLoading, setIsLoading] = useState(false);
+    const [userToken, setUserToken] = useState('dummy_token'); // Bypass login
 
     useEffect(() => {
-        const checkToken = async () => {
-            const token = await authService.getToken();
-            setUserToken(token);
-            setIsLoading(false);
-        };
-        checkToken();
+        // Bypass login check for now to show HomeScreen directly
+        // const checkToken = async () => {
+        //     const token = await authService.getToken();
+        //     setUserToken(token);
+        //     setIsLoading(false);
+        // };
+        // checkToken();
     }, []);
 
     if (isLoading) {

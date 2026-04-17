@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Doctor Discovery | Asian Hospital</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Public+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-fixed-variant": "#1b4b69",
+                        "on-error": "#ffffff",
+                        "on-secondary-container": "#640016",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-container": "#fe5f6e",
+                        "on-surface-variant": "#42474d",
+                        "primary-container": "#1f4e6d",
+                        "secondary": "#b2273b",
+                        "surface-container-high": "#e6e8eb",
+                        "primary-fixed-dim": "#a0cbf0",
+                        "on-tertiary-fixed-variant": "#624009",
+                        "on-error-container": "#93000a",
+                        "surface-bright": "#f7f9fc",
+                        "inverse-surface": "#2d3133",
+                        "on-primary-fixed": "#001e30",
+                        "on-tertiary-container": "#e3b172",
+                        "outline": "#72787e",
+                        "surface-dim": "#d8dadd",
+                        "on-primary": "#ffffff",
+                        "on-secondary-fixed": "#40000b",
+                        "on-background": "#191c1e",
+                        "on-tertiary": "#ffffff",
+                        "tertiary": "#4a2d00",
+                        "inverse-on-surface": "#eff1f4",
+                        "surface-tint": "#366383",
+                        "surface-variant": "#e0e3e6",
+                        "primary": "#003754",
+                        "on-secondary": "#ffffff",
+                        "surface-container-highest": "#e0e3e6",
+                        "surface-container": "#eceef1",
+                        "background": "#f7f9fc",
+                        "surface": "#f7f9fc",
+                        "error": "#ba1a1a",
+                        "tertiary-fixed": "#ffddb6",
+                        "on-secondary-fixed-variant": "#900626",
+                        "on-tertiary-fixed": "#2a1800",
+                        "outline-variant": "#c1c7ce",
+                        "surface-container-low": "#f2f4f7",
+                        "on-primary-container": "#93bfe3",
+                        "on-surface": "#191c1e",
+                        "tertiary-container": "#66430d",
+                        "primary-fixed": "#cae6ff",
+                        "error-container": "#ffdad6",
+                        "secondary-fixed-dim": "#ffb3b4",
+                        "inverse-primary": "#a0cbf0",
+                        "tertiary-fixed-dim": "#f0bd7d",
+                        "secondary-fixed": "#ffdada"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Public Sans"],
+                        "label": ["Public Sans"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Public Sans', sans-serif; }
+        h1, h2, h3, .headline { font-family: 'Manrope', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="bg-slate-50/80 dark:bg-slate-950/80 backdrop-blur-xl fixed top-0 z-50 flex justify-between items-center px-6 py-4 w-full">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center overflow-hidden">
+<img alt="Hospital Logo" data-alt="professional minimalist logo for Asian Hospital with a clean medical cross and sleek geometric shapes in deep blue" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBbWHGqFVNaUAzwzV8iMO1sdmR2vIMRJdpSjAnqUSe6bjc_fJsKCsZRDh6P-QVNW7E2-pm6zSq8SXsgXjvlHY1w9Y1l2HSCEX-ptCUQKqLdneLwOfBNX7fnapPg2geQyz7aydX46xunyvSs6Uttobr6PJSneVS5XO1n-bKrmdDsLOuta9EWRsKyVMvQRk-nx2jBWLy_5RyDggqJ7kLTu3jxSfh0Nq9fy4-j42uUklQSaBU5lHjOego-YsfqqouCQ9hwsZ5S-84tu7Bs"/>
+</div>
+<h1 class="text-xl font-extrabold text-sky-900 dark:text-sky-100 tracking-tight">Asian Hospital</h1>
+</div>
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:opacity-80 transition-opacity active:scale-95 duration-200">
+<span class="material-symbols-outlined text-sky-900 dark:text-sky-100">notifications</span>
+</button>
+</header>
+<main class="pt-24 px-6">
+<!-- Search & Filter Header -->
+<section class="mb-8">
+<div class="flex flex-col gap-4">
+<h2 class="text-3xl font-extrabold text-primary tracking-tight leading-tight">Find your specialist</h2>
+<!-- Search Bar -->
+<div class="relative group">
+<div class="absolute inset-y-0 left-4 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-outline">search</span>
+</div>
+<input class="w-full bg-surface-container-high border-none rounded-xl py-4 pl-12 pr-4 text-on-surface focus:ring-2 focus:ring-primary focus:bg-surface-container-lowest transition-all" placeholder="Search doctors, clinics..." type="text"/>
+</div>
+<!-- Chips/Filters -->
+<div class="flex gap-3 overflow-x-auto hide-scrollbar -mx-6 px-6">
+<button class="bg-secondary-container text-on-secondary-container px-5 py-2.5 rounded-full flex items-center gap-2 whitespace-nowrap text-sm font-semibold shadow-sm">
+<span class="material-symbols-outlined text-lg">tune</span>
+                        All Filters
+                    </button>
+<button class="bg-surface-container-high text-on-surface-variant px-5 py-2.5 rounded-full whitespace-nowrap text-sm font-semibold hover:bg-surface-container-highest transition-colors">
+                        Cardiology
+                    </button>
+<button class="bg-surface-container-high text-on-surface-variant px-5 py-2.5 rounded-full whitespace-nowrap text-sm font-semibold hover:bg-surface-container-highest transition-colors">
+                        Available Today
+                    </button>
+<button class="bg-surface-container-high text-on-surface-variant px-5 py-2.5 rounded-full whitespace-nowrap text-sm font-semibold hover:bg-surface-container-highest transition-colors">
+                        Experience 10+ yrs
+                    </button>
+</div>
+</div>
+</section>
+<!-- Featured Doctors - Bento Style / Asymmetric -->
+<section class="mb-10">
+<div class="flex items-center justify-between mb-4">
+<h3 class="text-xl font-bold text-primary">Top Specialists</h3>
+<span class="text-sm font-semibold text-secondary">See all</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Doctor Card 1: Main Highlight -->
+<div class="bg-surface-container-lowest rounded-3xl overflow-hidden shadow-sm relative group">
+<div class="flex flex-col h-full">
+<div class="relative h-64 overflow-hidden">
+<img alt="Dr. Ananya Sharma" class="w-full h-full object-cover grayscale-[0.2] group-hover:scale-105 transition-transform duration-700" data-alt="Close up portrait of a confident female Indian doctor in her 30s wearing a white lab coat and stethoscope, warm clinical lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCz_u_GNYv1O3Ou-1Vc3JeTCO2F17vjCmQ4RyfO8beuf_wQmmzDjjJgX0nbNJXBpq2M2egbrQb49aZIqxImKyqMDeoG43acdPsEf6F1c_tqP-Zxzh5V-wkT9WjIoHMq8hUeMobPNBSV9NQXG_6OTLrGyjviOU8O-Tme3rYRYimnzRmzeAzfmmuECMBwoOhV7aXjAC2s7QLhDGPp8xdJSZdgKN6nCVZFncx7WtlTp8PU6wAdcA4Ft3mzsptv1QwfEvKUP2W0BZrsqG_y"/>
+<div class="absolute top-4 left-4 bg-white/90 backdrop-blur-md px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider text-primary">
+                                ⭐ 4.9 Rated
+                            </div>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-2">
+<div>
+<h4 class="text-2xl font-bold text-primary mb-1">Dr. Ananya Sharma</h4>
+<p class="text-secondary font-semibold text-sm">Senior Cardiologist</p>
+</div>
+<div class="text-right">
+<p class="text-xs font-medium text-outline uppercase tracking-tighter">Experience</p>
+<p class="text-lg font-bold text-primary">12 Yrs</p>
+</div>
+</div>
+<div class="flex flex-col gap-3 my-4">
+<div class="flex items-center gap-2 text-on-surface-variant text-sm">
+<span class="material-symbols-outlined text-lg">location_on</span>
+<span>South Extension Clinic, New Delhi</span>
+</div>
+<div class="flex items-center gap-2 text-on-surface-variant text-sm">
+<span class="material-symbols-outlined text-lg">payments</span>
+<span class="font-bold text-on-surface">₹1,500</span>
+<span class="text-outline text-xs">Consultation Fee</span>
+</div>
+</div>
+<button class="w-full bg-gradient-to-r from-primary to-primary-container text-white py-4 rounded-full font-bold text-lg active:scale-95 transition-transform">
+                                Book Now
+                            </button>
+</div>
+</div>
+</div>
+<!-- Doctor Card 2: Compact Secondary -->
+<div class="bg-surface-container-lowest rounded-3xl p-5 flex flex-row gap-5 shadow-sm">
+<div class="w-28 h-full rounded-2xl overflow-hidden flex-shrink-0">
+<img alt="Dr. Michael Chen" class="w-full h-full object-cover" data-alt="Professional headshot of a male doctor with glasses smiling, neutral grey background, high-end editorial lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBrNiFJL_6RJtSCS6kvV70b1mlRd7PORwQ-BE48dTD0Lwceg4tsEKb8Wu7mnlP6QFvBqrCzEqmMioP9xcBx37dudyB3kdlufgFUEnQo541XNXnkLt2qIyfrJKsH0h5cYGr0y3Btw00xWnyD6hb1B-WKjLVlcl2S4bqn2Gvn_liQXQPKgKIKs560kHZBUTvp47F-v8hDpCadgSeEk6m8CBQRtPH1Z1Uax6bDXPBjDWC8KsBthxRpArBlUikNeZhpTN8VZN7qemVcR2Iq"/>
+</div>
+<div class="flex flex-col justify-between flex-grow">
+<div>
+<p class="text-[10px] font-bold text-secondary uppercase tracking-widest mb-1">Pediatrics</p>
+<h4 class="text-xl font-bold text-primary leading-tight">Dr. Michael Chen</h4>
+<p class="text-sm text-on-surface-variant mt-1">9 Years Exp • ₹1,200</p>
+</div>
+<div class="flex gap-2 mt-4">
+<button class="flex-1 bg-surface-container-high text-primary py-2 rounded-xl font-bold text-sm hover:bg-surface-container-highest transition-colors">
+                                View Profile
+                            </button>
+<button class="w-12 h-10 bg-primary text-white rounded-xl flex items-center justify-center active:scale-90 transition-transform">
+<span class="material-symbols-outlined">calendar_add_on</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Doctor Card 3: Compact Secondary -->
+<div class="bg-surface-container-lowest rounded-3xl p-5 flex flex-row gap-5 shadow-sm">
+<div class="w-28 h-full rounded-2xl overflow-hidden flex-shrink-0">
+<img alt="Dr. Sarah Jenkins" class="w-full h-full object-cover" data-alt="Female doctor in clinical setting looking at camera, soft focus background of a modern hospital hallway" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCobyPIGx_W7Sn6LHAi7MD28_eh9srWotumWYkmsmCyZMMHDYR6oPs8VFaAPyOeqKdRxec4PqF-3xRMcPENndXdDf4p-8RRv40mHYsWJkjqamhU-l_gB_fbGvFM7SFsVFhsbutzBxjnwZBiUdQ1_0ExBgrex-MNg5ypcZ3hh_G-PrfIqkRXbiklbLtUKSuYC8R4BxHtbrtNCVsfLrSoQnZK_h9ZCNuefXHFaRWgIfbqVkOikfvMoS69chgnSn0JfP72XO5syg5r44pl"/>
+</div>
+<div class="flex flex-col justify-between flex-grow">
+<div>
+<p class="text-[10px] font-bold text-secondary uppercase tracking-widest mb-1">Neurology</p>
+<h4 class="text-xl font-bold text-primary leading-tight">Dr. Sarah Jenkins</h4>
+<p class="text-sm text-on-surface-variant mt-1">15 Years Exp • ₹2,000</p>
+</div>
+<div class="flex gap-2 mt-4">
+<button class="flex-1 bg-surface-container-high text-primary py-2 rounded-xl font-bold text-sm hover:bg-surface-container-highest transition-colors">
+                                View Profile
+                            </button>
+<button class="w-12 h-10 bg-primary text-white rounded-xl flex items-center justify-center active:scale-90 transition-transform">
+<span class="material-symbols-outlined">calendar_add_on</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Availability Banner (Tonal Transition) -->
+<section class="mb-10 bg-primary-container/20 rounded-3xl p-8 flex items-center gap-6 relative overflow-hidden">
+<div class="absolute right-[-20px] bottom-[-20px] opacity-10">
+<span class="material-symbols-outlined text-9xl">emergency</span>
+</div>
+<div class="relative z-10">
+<h4 class="text-lg font-bold text-primary mb-2">Need immediate care?</h4>
+<p class="text-on-primary-fixed-variant text-sm mb-4 max-w-[200px]">Talk to our duty doctors available 24/7 for urgent consultations.</p>
+<button class="text-secondary font-bold text-sm flex items-center gap-2">
+                    Consult Now
+                    <span class="material-symbols-outlined text-sm">arrow_forward_ios</span>
+</button>
+</div>
+</section>
+</main>
+<!-- Floating AI button -->
+<button class="fixed bottom-28 right-6 w-16 h-16 bg-gradient-to-br from-primary to-primary-container text-white rounded-full shadow-2xl flex items-center justify-center z-40 ring-4 ring-white/20 active:scale-90 transition-all duration-300">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">smart_toy</span>
+</button>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-6 pt-3 bg-white/80 dark:bg-slate-900/80 backdrop-blur-xl z-50 rounded-t-3xl shadow-[0_-4px_24px_0_rgba(0,0,0,0.04)]">
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-3 py-1.5 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-2xl transition-all" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="text-[11px] font-semibold Public Sans">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-3 py-1.5 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-2xl transition-all" href="#">
+<span class="material-symbols-outlined">calendar_today</span>
+<span class="text-[11px] font-semibold Public Sans">Appointments</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-sky-100 dark:bg-sky-900/40 text-sky-900 dark:text-sky-100 rounded-2xl px-3 py-1.5 scale-90 transition-all duration-300" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">medical_services</span>
+<span class="text-[11px] font-semibold Public Sans">Doctors</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-3 py-1.5 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-2xl transition-all" href="#">
+<span class="material-symbols-outlined">monitor_heart</span>
+<span class="text-[11px] font-semibold Public Sans">Health</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-3 py-1.5 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-2xl transition-all" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[11px] font-semibold Public Sans">Profile</span>
+</a>
+</nav>
+</body></html>
